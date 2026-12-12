@@ -17,7 +17,7 @@ I participated in the mapping activities and was responsible for the assigned **
 
 The project covers the Falakata area of Alipurduar district, situated in the northern part of West Bengal, India.
 
-![Falakata Study Area](images/Falakata_study_area.png)
+![Falakata Study Area](Falakata_study_area.png)
 
 ## 4. Data and Reference Materials
 
