@@ -35,7 +35,7 @@ The mapping work was organized into the following major stages:
 4. **Spatial Data Organization:** Managing the digitised features and associated spatial information.
 5. **Output Preparation:** Completing and organizing the mapping results.
 
-![Project Methodology](images/Falakata 2K Mapping Workflow.png)
+![Project Methodology](images/Falakata_2K_Mapping_Workflow.png)
 
 ## 6. Mapping Activities
 
