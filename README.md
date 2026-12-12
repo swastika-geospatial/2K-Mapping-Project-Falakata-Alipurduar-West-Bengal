@@ -17,7 +17,7 @@ I participated in the mapping activities and was responsible for the assigned **
 
 The project covers the Falakata area of Alipurduar district, situated in the northern part of West Bengal, India.
 
-![Falakata Study Area](Images/Falakata_study_area.png)
+![Falakata Study Area](images/Falakata_study_area.png)
 
 ## 4. Data and Reference Materials
 
@@ -35,13 +35,13 @@ The mapping work was organized into the following major stages:
 4. **Spatial Data Organization:** Managing the digitised features and associated spatial information.
 5. **Output Preparation:** Completing and organizing the mapping results.
 
-![Project Methodology](Images/Falakata_GIS_Mapping_Workflow.png)
+![Project Methodology](images/Falakata 2K Mapping Workflow.png)
 
 ## 6. Mapping Activities
 
 The primary activities involved large-scale geospatial mapping and digitisation of geographical features within the assigned project zone. The work contributed to the preparation of detailed spatial datasets for the Falakata region.
 
-![Mapping Activities](Images/Mapping_activities.jpg)
+![Mapping Activities](images/Mapping_activities.jpg)
 
 ## 7. Assigned Project Zone
 
