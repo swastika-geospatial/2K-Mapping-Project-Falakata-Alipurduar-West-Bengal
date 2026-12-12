@@ -41,7 +41,7 @@ The mapping work was organized into the following major stages:
 
 The primary activities involved large-scale geospatial mapping and digitisation of geographical features within the assigned project zone. The work contributed to the preparation of detailed spatial datasets for the Falakata region.
 
-![Mapping Activities](images/Mapping_activities.jpg)
+![Mapping Activities](images/Mapping_activities.png)
 
 ## 7. Assigned Project Zone
 
